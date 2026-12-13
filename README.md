@@ -1,5 +1,6 @@
 # Sales Performance Analysis Dashboard | Excel
-
+## Dashboard Preview
+![Sales Dashboard](Sales_Dashboard.png)
 ## Project Overview
 An end-to-end Excel data analytics project analyzing 1,000 sales orders to evaluate business performance, identify sales trends, and generate actionable business insights through an interactive dashboard.
 
